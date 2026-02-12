@@ -1,0 +1,10 @@
+D:\Karlo RImac\Novi Zadatak\bin\Debug\Novi Zadatak.exe.config
+D:\Karlo RImac\Novi Zadatak\bin\Debug\Novi Zadatak.exe
+D:\Karlo RImac\Novi Zadatak\bin\Debug\Novi Zadatak.pdb
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi Zadatak.csproj.AssemblyReference.cache
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi_Zadatak.Form1.resources
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi_Zadatak.Properties.Resources.resources
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi Zadatak.csproj.GenerateResource.cache
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi Zadatak.csproj.CoreCompileInputs.cache
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi Zadatak.exe
+D:\Karlo RImac\Novi Zadatak\obj\Debug\Novi Zadatak.pdb
